@@ -1,4 +1,4 @@
-Welcome to the BrewFile wiki!
+Welcome to the MyPC-Infrastructure wiki!
 
 It's' MyPC Infrastructure Repository
 
